@@ -58,24 +58,14 @@ Di luar kuliah, saya menjalankan **Ry.Universe_80** dan toko
 </tr>
 </table>
 
-## Aktivitas GitHub saya
-
-<table align="center">
-<tr>
-<td width="49%" valign="top" align="center">
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=slanders991&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=ffffff&text_color=c9d1d9" alt="GitHub Stats"/>
-</td>
-<td width="49%" valign="top" align="center">
-<img width="100%" src="https://streak-stats.demolab.com?user=slanders991&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak"/>
-</td>
-</tr>
-</table>
+## Kalender commit saya
 
 <div align="center">
 
-<sub><b>Kalender commit</b></sub>
+<img width="96%" src="assets/calendar.svg" alt="Kalender commit slanders991"/>
 
-<img width="96%" src="https://ghchart.rshah.org/8b949e/slanders991" alt="Kalender commit slanders991"/>
+<sub>Satu kotak = satu hari. Abu gelap berarti tidak ada commit.
+Cyan berarti ada commit — makin cerah, makin banyak.</sub>
 
 </div>
 
