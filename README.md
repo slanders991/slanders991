@@ -1,16 +1,15 @@
-## Hi there 👋
+# Roy Subagya Santoso
 
-<!--
-**slanders991/slanders991** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend / Fullstack Developer — NestJS · TypeScript · Next.js · PostgreSQL
 
-Here are some ideas to get you started:
+Mahasiswa S1 Rekayasa Perangkat Lunak UPI (IPK 3,50), berbasis Jakarta / Bandung.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Backend e-commerce Qusilla di PT Sukses Berkah Indonesia (NestJS, Prisma, PostgreSQL)
+- QA Owner capstone Asah 2026 — 259 test case terdokumentasi
+- Frontend: Next.js, React, Tailwind CSS, integrasi REST API
+- Menjalankan Ry.Universe_80 dan toko Noxis By Be.January di lima marketplace
+
+Terbuka untuk magang berbayar, full-time junior, dan freelance proyek (Jabodetabek / Bandung / remote).
+
+- Web: https://www.ry-universe.my.id/
+- LinkedIn: https://www.linkedin.com/in/roy-subagya-santoso
