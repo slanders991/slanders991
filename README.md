@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Roy Subagya Santoso — Backend / Fullstack Developer"/>
+<img src="assets/banner.svg" width="100%" alt="Roy Subagya Santoso — Fullstack Developer"/>
 
-**Saya membangun backend, lalu mengujinya sampai tuntas.**
+**Saya membangun fitur backend dan frontend, lalu mengujinya sendiri sampai tuntas.**
 
 <p>
 <a href="https://www.linkedin.com/in/roy-subagya-santoso-08a1ba436/"><img src="https://img.shields.io/badge/LinkedIn-Roy%20Subagya%20Santoso-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -15,11 +15,13 @@
 ## Halo, saya Roy 👋
 
 Saya mahasiswa S1 Rekayasa Perangkat Lunak di UPI, IPK 3,50/4,00.
-Saya tinggal di Jakarta dan Bandung, dan fokus di backend dan QA.
+Saya tinggal di Jakarta dan Bandung. Fokus saya backend, frontend, dan QA.
 
-Terakhir saya membangun backend e-commerce **Qusilla** dengan NestJS
-dan PostgreSQL. Di proyek capstone Asah 2026, saya menguji 259 test case.
-Hasilnya 238 PASS, 9 FAIL, 12 OPEN. Tidak ada yang dilewati.
+Di backend, terakhir saya membangun e-commerce **Qusilla** dengan NestJS,
+Prisma, dan PostgreSQL. Di frontend, saya membangun antarmuka dengan
+Next.js, React, dan Tailwind CSS. Keduanya saya uji sendiri:
+di capstone Asah 2026 saya menguji 259 test case, hasilnya
+238 PASS, 9 FAIL, 12 OPEN. Tidak ada yang dilewati.
 
 Di luar kuliah, saya menjalankan **Ry.Universe_80** dan toko
 **Noxis By Be.January** di lima marketplace.
@@ -69,13 +71,23 @@ Di luar kuliah, saya menjalankan **Ry.Universe_80** dan toko
 </tr>
 </table>
 
+<div align="center">
+
+<sub><b>Kalender commit</b></sub>
+
+<img width="96%" src="https://ghchart.rshah.org/8b949e/slanders991" alt="Kalender commit slanders991"/>
+
+</div>
+
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
 ## Freelance & kontak
 
 Saya juga menerima proyek freelance: landing page, company profile,
 undangan digital, QA manual, dan setup toko marketplace.
-Kerjanya async, dan ruang lingkupnya kita sepakati tertulis di awal.
+Di sela itu, saya juga bisa bantu pengolahan data dan admin marketplace:
+input, pembersihan, dan rekap Excel/Sheets. Kerjanya async,
+dan ruang lingkupnya kita sepakati tertulis di awal.
 
 **Saya lagi cari magang berbayar, kerja full-time, atau proyek freelance.**
 Saya bisa di Jabodetabek, Bandung, atau remote.
