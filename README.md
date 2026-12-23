@@ -72,6 +72,23 @@ Backend / Fullstack Developer berbasis **Jakarta / Bandung**, mahasiswa **S1 Rek
 | [Portfolio-websites](https://github.com/slanders991/Portfolio-websites) | Placeholder portfolio | ⏳ Belum ada kode |
 | [ProjectWebsite-PTI_Quiz-2](https://github.com/slanders991/ProjectWebsite-PTI_Quiz-2) | Repo tugas PTI | ⏳ Kode belum terunggah |
 
+
+## Fokus & Pencapaian
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/QA%20Capstone-259%20test%20case-000000?style=for-the-badge&logo=checkmarx&logoColor=white" alt="QA"/>
+<img src="https://img.shields.io/badge/IPK-3%2C50%20%2F%204%2C00-000000?style=for-the-badge&logo=googlescholar&logoColor=white" alt="IPK"/>
+<img src="https://img.shields.io/badge/E--commerce-5%20marketplace-000000?style=for-the-badge&logo=shopee&logoColor=white" alt="Marketplace"/>
+<img src="https://img.shields.io/badge/Backend-NestJS%20%C2%B7%20PostgreSQL-000000?style=for-the-badge&logo=nestjs&logoColor=white" alt="Backend"/>
+
+</div>
+
+- 🔭 **Sedang fokus:** backend e-commerce yang rapi dan teruji — REST API, Prisma, PostgreSQL, dan dokumentasi QA
+- 🌱 **Sedang belajar:** arsitektur backend modular, pengujian API, dan otomasi operasional marketplace
+- 💼 **Layanan freelance:** landing page, company profile, undangan/template digital, QA manual per proyek, setup & rapikan toko marketplace
+- ⚡ **Cara kerja:** bukti terukur sebelum klaim selesai — test case, screenshot, dan verifikasi live
+
 ## GitHub Analytics
 
 <div align="center">
