@@ -12,4 +12,4 @@ Mahasiswa S1 Rekayasa Perangkat Lunak UPI (IPK 3,50), berbasis Jakarta / Bandung
 Terbuka untuk magang berbayar, full-time junior, dan freelance proyek (Jabodetabek / Bandung / remote).
 
 - Web: https://www.ry-universe.my.id/
-- LinkedIn: https://www.linkedin.com/in/roy-subagya-santoso
+- LinkedIn: https://www.linkedin.com/in/roy-subagya-santoso-08a1ba436/
